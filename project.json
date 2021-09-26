@@ -1,0 +1,16 @@
+{
+  "name": "更新语法demo示例的副本",
+  "description": "",
+  "version": "0.0.8",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/d81de50c/Ga7cY65cSQ77IFBqqjBds.jpeg"
+}

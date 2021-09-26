@@ -1,0 +1,34 @@
+$schema: Dialog
+
+对话:
+  标题: 对话标题
+
+  人物列表:
+    - 姓名: 眼镜老师  #第一个人物昵称
+      地址: https://static.cleword.cn/images/ZQfdxXpgThU3XOs_gOxn3.png
+                #图片可以通过上方工具栏的图片功能上传
+    - 姓名: 学员  #第二个人物昵称
+      方向: right   #定位该人物为右侧弹出
+      地址: https://static-legacy.dingtalk.com/media/lADPBE1XY55CbufNA-jNA90_989_1000.jpg
+                #图片可以通过上方工具栏的图片功能上传
+  内容:
+    - 图片:
+        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
+        对齐: 居中
+    - 旁白: 这里的图片会出现在中间居中
+    - 内嵌:
+        链接:  https://player.bilibili.com/player.html?aid=842447938&bvid=BV1g54y1C7qf&cid=243781191&page=1 # 链接
+        说明: 对内嵌的一些说明
+        对齐: 居右   # 居左,居中,居右
+    - 旁白: 这里的视频在PC端会出现在右侧  
+    - 旁白: 下面是内容设计师提供的结合markdown的对话样式，非常的好看！又多了一种文字表现样式哦
+    - 发言:
+        谁: 眼镜老师  # 姓名A
+        说:  
+        - |
+          ### 小标题
+          这里可以写一些小的段落
+          下面的语法像引用的样式
+          > 这种样式希望可以丰富大家的创作语法库
+
+    - 调用: PPT
